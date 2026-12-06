@@ -4,7 +4,7 @@ go 1.25
 
 require (
 	github.com/altcha-org/altcha-lib-go v1.0.0
-	github.com/coreos/go-systemd/v22 v22.7.0
+	github.com/coreos/go-systemd/v22 v22.8.0
 	github.com/getbrevo/brevo-go v1.1.3
 	github.com/gregdel/pushover v1.4.0
 	github.com/prometheus/client_golang v1.23.2
